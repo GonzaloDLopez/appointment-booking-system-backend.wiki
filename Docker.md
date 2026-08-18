@@ -28,7 +28,7 @@ docker compose down
 
 For this disposable portfolio environment only, `docker compose down -v` also deletes its PostgreSQL and n8n data volumes.
 
-# Docker-compose
+## Docker-compose
 
 ```
 name: agendify
